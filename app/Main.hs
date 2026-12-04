@@ -2,6 +2,7 @@ module Main (main) where
 
 import Data.List ((!?))
 import Day01 qualified
+import Day02 qualified
 import System.Environment (getArgs)
 import System.Exit (die)
 import Text.Printf (printf)
@@ -21,7 +22,7 @@ main = do
 
 days :: [(Int, Solver)]
 days =
-  [(1, Day01.solve)]
+  [(1, Day01.solve), (2, Day02.solve)]
 
 pick :: [String] -> Either String (Int, Solver)
 pick args =

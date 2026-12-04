@@ -61,6 +61,7 @@ library
     exposed-modules:
         Utils
         Day01
+        Day02
 
     -- Modules included in this library but not exported.
     -- other-modules:
@@ -94,7 +95,8 @@ executable aoc26
     -- Other library packages from which modules are imported.
     build-depends:
         base ^>=4.20.2.0,
-        aoc26
+        aoc26,
+        text
 
     -- Directories containing source files.
     hs-source-dirs:   app
