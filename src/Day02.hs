@@ -2,12 +2,12 @@ module Day02 (solve) where
 
 import Data.List (find)
 import Data.Map.Strict qualified as Map
-import Utils (Solver, find', rotate)
+import Utils (Solver, find', show')
 
 solve :: Solver
 solve input =
   let cleaned = map (find' indices) (lines input !! 0)
-   in (show (part1 cleaned), show (part2 cleaned))
+   in show' (part1 cleaned, part2 cleaned)
 
 indices :: [(Char, Int)]
 indices = zip "roygbv" [0 ..]
@@ -17,10 +17,7 @@ distance curr next =
   if curr == next then 6 else (next - curr) `mod` 6
 
 part1 :: [Int] -> Int
-part1 xs = sum (zipWith distance (0:xs) xs)
-
-searchPattern :: Int -> [Int]
-searchPattern k = rotate k [0 .. 5]
+part1 xs = sum (zipWith distance (0 : xs) xs)
 
 part2Helper :: Map.Map Int Int -> Int -> [Int]
 part2Helper freq curr =
