@@ -4,6 +4,7 @@ import Data.List ((!?))
 import Day01 qualified
 import Day02 qualified
 import Day03 qualified
+import Day04 qualified
 import System.Environment (getArgs)
 import System.Exit (die)
 import Text.Printf (printf)
@@ -23,7 +24,11 @@ main = do
 
 days :: [(Int, Solver)]
 days =
-  [(1, Day01.solve), (2, Day02.solve), (3, Day03.solve)]
+  [ (1, Day01.solve),
+    (2, Day02.solve),
+    (3, Day03.solve),
+    (4, Day04.solve)
+  ]
 
 pick :: [String] -> Either String (Int, Solver)
 pick args =

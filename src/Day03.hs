@@ -9,8 +9,8 @@ type Point = (Int, Int)
 
 solve :: Solver
 solve input =
-  let input' = lines input in
-  show' (part1 (toSparse input'), (part2 input'))
+  let input' = lines input
+   in show' (part1 (toSparse input'), (part2 input'))
 
 toSparse :: [String] -> [[Int]]
 toSparse = map (elemIndices '#')
