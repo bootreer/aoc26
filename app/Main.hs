@@ -5,6 +5,7 @@ import Day01 qualified
 import Day02 qualified
 import Day03 qualified
 import Day04 qualified
+import Day05 qualified
 import System.Environment (getArgs)
 import System.Exit (die)
 import Text.Printf (printf)
@@ -27,7 +28,8 @@ days =
   [ (1, Day01.solve),
     (2, Day02.solve),
     (3, Day03.solve),
-    (4, Day04.solve)
+    (4, Day04.solve),
+    (5, Day05.solve)
   ]
 
 pick :: [String] -> Either String (Int, Solver)
